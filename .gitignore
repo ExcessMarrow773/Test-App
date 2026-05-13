@@ -1,0 +1,4 @@
+.vscode
+Test App/
+.venv
+__pycache__/
